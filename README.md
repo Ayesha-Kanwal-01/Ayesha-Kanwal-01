@@ -1,16 +1,25 @@
-## Hi there 👋
+## Assalamu Alaikum! 🥰🥰
+Welcome to my GitHub profile!  
+I'm Ayesha Kanwal, a Front-End Developer Learner passionate about building beautiful and responsive websites.
 
-<!--
-**Ayesha-Kanwal-01/Ayesha-Kanwal-01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 I'm currently learning:
+- JavaScript & DOM manipulation
+- Git & GitHub
+- Responsive Web Design
 
-Here are some ideas to get you started:
+💻 Projects I enjoy building:
+- Responsive portfolio websites
+- Landing pages
+- Small web apps using HTML, CSS, and JS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- HTML & CSS
+- JavaScript (Beginner)
+- Git & GitHub
+- Responsive Design
+
+😜 Fun fact: I love learning web development one small project at a time!
+
+👉 Connect on [LinkedIn](www.linkedin.com/in/ayesha-kanwal01)
+
+
