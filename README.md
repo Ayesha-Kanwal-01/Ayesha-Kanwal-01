@@ -24,7 +24,7 @@ I enjoy creating projects and improving my coding skills every day.
 ⚡ Fun fact: I enjoy learning something new every day in web development.😜🥰
 
 ## Contact Me
-- LinkedIn: [linkedin.com/in/ayesha](www.linkedin.com/in/ayesha-kanwal01)
+- LinkedIn: [www.linkedin.com/in/ayesha-kanwal01]
 
 ---
 Thank You 😊
